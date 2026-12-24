@@ -1,3 +1,5 @@
+bin/
 Dist/
+obj/
 Releases/
 *.bat
