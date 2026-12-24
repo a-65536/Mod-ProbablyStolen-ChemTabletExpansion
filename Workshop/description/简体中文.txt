@@ -3,7 +3,7 @@
 [h1]简介[/h1]
 为原版机器[b]化学制剂成型机[/b]修改了一下ui（可以在设置里开关），加入了选中项目的高亮；并且新增了[b]水培营养片[/b]和[b]净水药片[/b]的压片配方，如图所示：
 
-[img]https://i.postimg.cc/gJXQg3MN/2026-11-15.png[/img]
+[img]https://raw.githubusercontent.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion/refs/heads/main/Workshop/pictures/Preview.png[/img]
 [i]图中一次性选择两个项目是没法实现的啦，这里只是标注一下新配方[/i]
 
 [h1]兼容[/h1]
@@ -19,9 +19,8 @@
 本来计划给像淀粉啊的物品加一些新的片剂的，在这里先问一下需求，如果需求大的话下个更新也加上
 
 [h1]协议[/h1]
-Github链接：https://github.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion
-
 这个项目以MIT协议开源，各位可以自行访问链接或者反编译获取源码。在符合游戏本身和Steam社区规范的前提下也允许任何形式的分发、修改等行为，并且无需告知本人。
+Github：https://github.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion
 
 [h1]后记[/h1]
 嗯这是第二个ai模组项目，眩晕瘫坐ing。
