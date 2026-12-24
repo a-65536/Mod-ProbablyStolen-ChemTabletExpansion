@@ -1,0 +1,32 @@
+[h3]This mod was created using DeepSeek v4.1 Flash with DeepSeek Harness[/h3]
+
+[h1]Introduction[/h1]
+This mod modifies the UI of the vanilla [b]Chemical Tablet Press[/b] (this feature can be toggled in the settings) and adds highlighting for selected items. It also introduces new recipes for pressing [b]Nutrient Tablets[/b] and [b]Water Purification Tablets[/b], as shown below:
+
+[img]https://raw.githubusercontent.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion/refs/heads/main/Workshop/pictures/Preview.png[/img]
+[i]Note: Selecting two items simultaneously as shown in the image isn't actually possible; it’s just used here to highlight the new recipes.[/i]
+
+[h1]Compatibility[/h1]
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846247476]Malo's Tablet Press Recipe Display Optimization[/url]: This mod's UI will override the changes made by my mod, regardless of load order or settings.
+
+[h1]Future Plans[/h1]
+I originally intended to add a toggle for the new tablet recipes, but I didn't get around to it—perhaps I'll include it in a future update?
+
+Also, I have intentionally omitted "purity" tags for the nutrient and purification tablets to avoid potential issues with the game's pricing mechanics. So, please use your own discretion if you decide to manufacture "counterfeit" goods!
+
+(If you prefer a version that includes purity tags, you might want to check out [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3837363766]Nutrient Tablet Press[/url] by another creator.)
+
+I’m also considering adding recipes for other items (like starch). Let me know if there’s any interest—if there’s enough demand, I’ll include them in the next update.
+
+[h1]License[/h1]
+This project is open-source under the MIT License. You are free to access the source code via the provided link or by decompiling the mod. You are free to distribute, modify, or otherwise use this mod in any way, provided that such actions comply with the game’s own terms and the Steam Community guidelines. No need to notify me.
+GitHub: https://github.com/a-65536/Mod-ProbablyStolen-ChemTabletExpansion
+
+[h1]Afterword[/h1]
+Well, this is my second AI-related mod project—I’m feeling a bit dizzy and slumped over from the effort!
+
+Also, it seems there might be similar projects by other authors on the Workshop, so there could be some overlap in functionality. Feel free to choose whichever one you prefer!
+
+If you have any suggestions, please feel free to share them in the comments section.
+
+[Translated by Google Translate]
